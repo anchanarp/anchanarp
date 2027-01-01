@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="176" viewBox="0 0 600 176" role="img" aria-label="BankSmart AI">
+  <defs>
+    <linearGradient id="pbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d0818"/>
+      <stop offset="100%" stop-color="#170f2b"/>
+    </linearGradient>
+    <linearGradient id="pacc" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#c026d3"/>
+    </linearGradient>
+    <radialGradient id="pglow" cx="90%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="176" rx="14" fill="url(#pbg)" stroke="#3b2663" stroke-width="1"/>
+  <rect width="600" height="176" rx="14" fill="url(#pglow)"/>
+  <rect x="0" y="0" width="600" height="3" rx="1.5" fill="url(#pacc)"/>
+  <text x="24" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#a78bfa" letter-spacing="0.8">MACHINE LEARNING · GENAI · ANALYTICS</text>
+  <rect x="454" y="18" width="122" height="22" rx="11" fill="#18102c" stroke="#8b5cf6" stroke-opacity="0.65"/>
+  <circle cx="468" cy="29" r="3.5" fill="#8b5cf6"/>
+  <text x="478" y="33" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#e2e8f0">LOCAL APP</text>
+  <text x="24" y="74" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="25" font-weight="700" fill="#f8fafc">BankSmart AI</text>
+  <text x="24" y="102" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" fill="#cbd5e1">Term deposit subscription prediction &amp; Gemini-powered campaign assistant</text>
+  
+        <rect x="24" y="128" width="78" height="24" rx="6" fill="#1b1230" stroke="#3b2663"/>
+        <text x="63" y="144" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#cbd5e1">Python</text>
+        <rect x="110" y="128" width="108" height="24" rx="6" fill="#1b1230" stroke="#3b2663"/>
+        <text x="164" y="144" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#cbd5e1">Scikit-learn</text>
+        <rect x="226.4" y="128" width="87" height="24" rx="6" fill="#1b1230" stroke="#3b2663"/>
+        <text x="270" y="144" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#cbd5e1">Streamlit</text>
+        <rect x="321.2" y="128" width="78" height="24" rx="6" fill="#1b1230" stroke="#3b2663"/>
+        <text x="360" y="144" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#cbd5e1">Altair</text>
+        <rect x="407.2" y="128" width="94" height="24" rx="6" fill="#1b1230" stroke="#3b2663"/>
+        <text x="454" y="144" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#cbd5e1">Gemini API</text>
+        <rect x="509.2" y="128" width="78" height="24" rx="6" fill="#1b1230" stroke="#3b2663"/>
+        <text x="548" y="144" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#cbd5e1">pytest</text>
+</svg>

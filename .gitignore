@@ -1,0 +1,19 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Python / Temporary
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.log
+
+# Secrets / Environment
+.env
+.env.*
+!.env.example
+secrets.toml
