@@ -129,6 +129,22 @@ const anchana = {
 
 ---
 
+## 🎮 Contribution Game
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anchanarp/anchanarp/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anchanarp/anchanarp/output/github-contribution-grid-snake.svg" />
+  <img alt="Animated contribution graph snake game for anchanarp" src="https://raw.githubusercontent.com/anchanarp/anchanarp/output/github-contribution-grid-snake-dark.svg" width="100%" />
+</picture>
+
+<sub>Auto-updated every 12 hours via GitHub Actions (`Platane/snk`) from real contribution data</sub>
+
+</div>
+
+---
+
 <div align="center">
 
 <sub>Verified from GitHub API on January 2, 2027 · `anchanarp` · Private repositories, unverified social links, and unavailable GitHub trophies are intentionally omitted</sub>
