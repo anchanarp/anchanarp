@@ -51,7 +51,7 @@ const anchana = {
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-6d28d9?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anchanarp/)
 [![GitHub](https://img.shields.io/badge/GITHUB-1e1536?style=for-the-badge&logo=github&logoColor=c4b5fd)](https://github.com/anchanarp)
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-a21caf?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-2-flax-seven.vercel.app)
+[![Portfolio]
 
 </div>
 
